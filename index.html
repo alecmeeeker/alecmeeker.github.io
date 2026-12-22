@@ -53,6 +53,14 @@
   .card__holdings { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--rule); }
   .card__holdings .caps { display: block; margin-bottom: 10px; }
   .card__holdings p { margin-bottom: 0; }
+  .card__citation { margin: 34px 0 0; padding-top: 20px; border-top: 1px solid var(--rule); }
+  .card__citation .caps { display: block; margin-bottom: 12px; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-mute); }
+  .card__citation-frame { display: block; box-sizing: border-box; max-width: 100%; border: 1px solid var(--rule-mid); padding: 6px; background: var(--paper); transition: border-color .2s ease; }
+  .card__citation-frame:hover { border-color: var(--navy); }
+  .card__citation-frame img { display: block; width: 100%; height: auto; }
+  .card__citation figcaption { margin-top: 12px; font-size: 0.92rem; line-height: 1.6; color: var(--ink-mute); max-width: 58ch; }
+  .card__citation figcaption a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--rule-mid); transition: color .2s ease, text-decoration-color .2s ease; }
+  .card__citation figcaption a:hover { color: var(--navy); text-decoration-color: var(--navy); }
   .card__close { margin-top: 44px; }
   .card__close p { margin-bottom: 0.6em; }
   .card__email {
@@ -109,6 +117,16 @@
     <div class="card__holdings">
       <p>Founder and CEO of Brooklyn New Media. Owner and publisher of <a href="https://bushwickdaily.com">Bushwick Daily</a>.</p>
     </div>
+
+    <figure class="card__citation">
+      <span class="caps">Recent Citation &middot; December 2026</span>
+      <a class="card__citation-frame" href="https://www.instagram.com/p/Dgc9cOFkbpg/" target="_blank" rel="noopener">
+        <img src="assets/mamdani-bushwick-daily.jpg" alt="NYC Mayor Zohran Mamdani (@nycmayor) Instagram post featuring Bushwick Daily reporting on the city's $10 million False Claims Act lawsuit">
+      </a>
+      <figcaption>
+        NYC Mayor Zohran Mamdani (<a href="https://www.instagram.com/p/Dgc9cOFkbpg/" target="_blank" rel="noopener">@nycmayor</a>) featured Bushwick Daily&rsquo;s reporting in announcing the city&rsquo;s $10 million False Claims Act lawsuit against landlord Barry Singer (438K+ likes, 10.4K reposts).
+      </figcaption>
+    </figure>
 
     <div class="card__close">
       <p>Work is taken on selectively. Always happy to grab a coffee in New York.</p>
